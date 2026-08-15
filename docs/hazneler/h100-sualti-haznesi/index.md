@@ -57,12 +57,6 @@ Arka Alüminyum Flanş – 300g
 
 350mm akrilik – 610g
 
-## Sensörler
-
-![h100 sualtı hazne](./image/IMG_3826-scaled.jpg)
-
-Suyla temas etmesi gereken basınç ve sıcaklık sensörü (MS5837) aktarıcı kart üzerinde dış yüzeyde yer almaktadır. Base modülü anahtarlamak için kullanılan hall effect sensörü ise aktarıcı kartın hazne içine bakan kısmında yer almaktadır. Sensörlerin çıkışları basınç sensörü için, Mavi +3,3V Siyah Gnd Yeşil SDA Beyaz SCL olarak belirlenmiştir. Hall effect sensörü için; sarı Vout Siyah Gnd Kırmızı Vin olarak belirlenmiştir.
-
 ## Hazne montaj kılavuzu
 
 Hazne kullanıma ilk hazırlanırken tüm o-ring contaların silikon sıvı gres ile yağlanması gereklidir. Bu özellikle akrilik ile temas eden kısımlarda sürtünmeyi azaltarak contaların aşınmasını engelleyecektir. Diğer yandan silikon gres yağı O-Ringin yüzeye daha iyi oturmasını sağlayacaktır.
