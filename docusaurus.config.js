@@ -111,7 +111,7 @@ const config = {
         },
         items: [
           {
-            to: 'https://degzrobotics.com/komponentler/',
+            to: 'https://degzrobotics.com/components/',
             label: 'Mağaza',
             position: 'left',
             className: 'navbar__icon navbar__shop',
@@ -143,11 +143,11 @@ const config = {
             items: [
               {
                 label: "🦕 English",
-                to: 'https://wiki.degzrobotics.com/en/',
+                to: 'https://wiki.degzrobotics.com/',
               },
               {
                 label: "🦖 Türkçe",
-                to: 'https://wiki.degzrobotics.com/',
+                to: 'https://wiki.degzrobotics.com/tr/',
               },
 
             ],
@@ -197,7 +197,7 @@ const config = {
       // announcementBar: {
       //   id: 'duyuru-6', // Güncelleme yaptıkça id arttırılacak
       //   content:
-      //   'Degz\'in yeni ürettiği <b>Suibo, Sublink, Hi-Base</b> ve birçok yeni ürün satışta! <a target="_blank" rel="noopener noreferrer" href="https://degzrobotics.com/komponentler/">Satın almak için mağazaya git!</a>',
+      //   'Degz\'in yeni ürettiği <b>Suibo, Sublink, Hi-Base</b> ve birçok yeni ürün satışta! <a target="_blank" rel="noopener noreferrer" href="https://degzrobotics.com/components/">Satın almak için mağazaya git!</a>',
       // isCloseable: true,
       // }
 
