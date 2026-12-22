@@ -12,7 +12,7 @@ sidebar_position : 2
 | Çap                          | 6.6 mm                 | 0.26 in       |
 | Uzunluk                      | 30 – 200 m             | 100 – 650 ft  |
 | Çalışma Mukavemeti           | 45 kgf                 | 100 lbf       |
-| Kırılma Dayanımı             | >100 kg/f              | 2200 lbf      |
+| Kırılma Dayanımı             | >100 kg/f              | >220 lbf      |
 | Minimum Çalışma Bükülme Çapı | 75mm                   | 3 in          |
 | Tatlı Suda Kaldırma Kuvveti  | Nötr                   |               |
 | Tuzlu Suda Kaldırma Kuvveti  | Hafif Pozitif          |               |

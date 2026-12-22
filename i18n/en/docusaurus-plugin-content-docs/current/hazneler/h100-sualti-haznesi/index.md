@@ -52,7 +52,7 @@ Front Aluminum Flange - 290g
 
 Rear Aluminum Flange - 300g
 
-200mm acrylic - (weight to be added)
+200mm acrylic - ~340g
 
 250mm acrylic - 430g
 

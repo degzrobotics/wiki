@@ -52,7 +52,7 @@ Teknik özellikleri arasında iç çap, dış çap, tuzlu suda kullanıma uygun 
 
 Arka Alüminyum Flanş – 300g
 
-200mm akrilik – (ağırlık bilgisi eklenecek)
+200mm akrilik – ~340g
 
 250mm akrilik – 430g
 
