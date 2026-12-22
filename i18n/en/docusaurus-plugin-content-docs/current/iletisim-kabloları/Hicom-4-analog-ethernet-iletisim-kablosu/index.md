@@ -26,11 +26,11 @@ The flexibility of the cable is designed to be high enough to give Deringezens p
 |------------------------------|------------------------|---------------|
 | Outer Coating | Polyurethane | |
 | Inner Wire Thickness | 26 AWG | |
-| Diameter | 6 mm | 0.23 in |
+| Diameter | 4 mm | 0.15 in |
 | Length | 30 - 200 m | 100 - 650 ft |
 | Operating Strength | 45 kgf | 100 lbf |
-| Crushing Strength | >100 kg/f | 220 lbf |
-| Minimum Working Bending Diameter | 75mm | 25mm |
+| Breaking Strength | >155 kg/f | 340 lbf |
+| Minimum Working Bending Diameter | 75mm | 3 in |
 | Fresh Water Buoyancy | Neutral | |
 | Buoyancy in Salt Water | Slightly Positive | |
 | Conductors | 2 Pair Twisted, 26 AWG | | |

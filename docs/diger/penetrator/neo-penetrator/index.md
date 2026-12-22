@@ -11,6 +11,11 @@ sidebar_position : 1
 
 Degz Neo Penetratör, su altı teknolojisinde kullanılan yenilikçi bir bağlantı elemanıdır. Yüksek basınç altında bile mükemmel bir sızdırmazlık performansı sunarak su altı araçlarının kablolarını güvenli ve sızdırmaz bir şekilde taşımasına olanak tanır. Plastik seçenekleri ve epoksi uygulaması ile güçlendirilmiş yapısı sayesinde, en zorlu su altı koşullarında dahi dayanıklılık gösterir. O-ring teknolojisi ile kolay montaj imkanı sunan Degz Neo Penetratör, vakum portu olarak da kullanılabilir, bu özelliğiyle su altı araçlarının performansını artıran çok yönlü bir çözümdür.
 
+## Teknik Özellikler
+
+- Azami derinlik: 300 metre
+- Azami kablo çapı: 6 mm
+
 ## Penetratör Grafik Çizimi 
 
 ![Neo-penetratör](./image/penetrator-grafik.png)

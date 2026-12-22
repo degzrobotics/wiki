@@ -11,8 +11,8 @@ sidebar_position : 2
 | Diameter | 6.6 mm | 0.26 in |
 | Length | 30 - 200 m | 100 - 650 ft |
 | Operating Strength | 45 kgf | 100 lbf |
-| Crushing Strength | >100 kg/f | 2200 lbf |
-| Minimum Working Bending Diameter | 75mm | 25mm |
+| Breaking Strength | >100 kg/f | 2200 lbf |
+| Minimum Working Bending Diameter | 75mm | 3 in |
 | Fresh Water Buoyancy | Neutral | |
 | Buoyancy in Salt Water | Slightly Positive | |
 | Conductors | 4 Pair Twisted, 26 AWG | | |

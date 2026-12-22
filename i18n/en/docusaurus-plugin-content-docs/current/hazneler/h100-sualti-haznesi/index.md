@@ -27,15 +27,16 @@ Technical features include inner diameter, outer diameter, saltwater material, a
 - Patented transmission technology
 - Fewer sealing elements (4 per cover including transfers)
 - Up to 8 motors output(24 Pin) / 8pin communication line / 4 pcs(8 pin) - switching channel line
-- Maximum depth varies according to the chamber length.
+- Length options: 200 / 250 / 300 / 350 mm
+- *Maximum depth varies according to the chamber length.
 
 ## Box Contents
 
 - Acrylic Bowl
 - H100 Flange (2 pcs)
 - H100 Cover
-- H100 Windshield Acrylic
-- H100 Transponder Card
+- H100 Front Acrylic
+- H100 Transfer Board
 - Cable Penetrator
 - 3×82 O-ring (7 pcs)
 - 3ML Special Grease Oil
@@ -47,9 +48,11 @@ Technical features include inner diameter, outer diameter, saltwater material, a
 
 Front Aluminum Flange - 290g
 
-250mm Hopper
+250mm Chamber
 
 Rear Aluminum Flange - 300g
+
+200mm acrylic - (weight to be added)
 
 250mm acrylic - 430g
 
@@ -61,7 +64,7 @@ Rear Aluminum Flange - 300g
 
 ![h100 underwater chamber](./image/IMG_3826-scaled.jpg)
 
-The pressure and temperature sensor (MS5837), which must come into contact with water, is located on the outer surface of the transponder board. The hall effect sensor used to switch the base module is located on the part of the transponder board facing into the reservoir. The outputs of the sensors are determined as Blue +3,3V Black Gnd Green SDA White SCL for the pressure sensor. For Hall effect sensor; yellow Vout Black Gnd Red Vin.
+The pressure and temperature sensor (MS5837), which must come into contact with water, is located on the outer surface of the transfer board. The hall effect sensor used to switch the base module is located on the part of the transfer board facing into the reservoir. The outputs of the sensors are determined as Blue +3,3V Black Gnd Green SDA White SCL for the pressure sensor. For Hall effect sensor; yellow Vout Black Gnd Red Vin.
 
 ## Chamber assembly guide
 

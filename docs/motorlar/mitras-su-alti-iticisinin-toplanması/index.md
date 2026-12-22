@@ -13,6 +13,19 @@ import DocCardList from '@theme/DocCardList';
 ![Mitras itici](./image/mitras.png)
 
 
+## Teknik Özellikler
+
+| Özellik | Değer |
+|---|---|
+| Gerilim | 3S-6S (12 – 25.2 V) |
+| İtki (24V / 16V / 12V) | >3 kgf / >2.4 kgf / >1.7 kgf |
+| Akım (24V / 16V / 12V) | ~10 A / ~8 A / ~6 A |
+| Azami derinlik | 500 m |
+| Önerilen sürücü | Blu 30A ESC |
+| Boyut | 83 × 86 × 93.5 mm |
+| Ağırlık | 250 g |
+| Kutu içeriği | Mitras itici, M5x16 vida ×4, ters pervane |
+
 ## Adım 1: Motor Montajı
 Motorun montajına başlarken, ilk olarak siyah renkli M1 Motor'umuzu alıp, mavi renkli Mitras Motor Tutucu içine yerleştiriyoruz. Bu iki parçayı birleştirirken, M10x15 boyutunda yalnızca bir adet vidayı kullanıyoruz. Vida, motorun gövdesindeki delik ile motor tutucunun karşılık gelen deliğine geçirilerek sabitleniyor. Vidalamayı yaparken, vidanın tam oturduğundan ve motorun tutucuya sağlam bir şekilde monte edildiğinden emin oluyoruz. Böylece motorumuz, tutucuya güvenli bir şekilde sabitlenmiş oluyor ve sonraki montaj adımlarına geçmeye hazırız.
 

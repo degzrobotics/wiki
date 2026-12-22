@@ -19,7 +19,7 @@ This depth and temperature sensor is developed using the MS5837-30BA module and 
 Feature | |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |Integration |Sensor is integrated with voltage converter board, easy to intervene. |
-Performance | It can measure pressure with 2mm accuracy up to a depth of 300 meters; It offers temperature measurement with ±1°C accuracy. Depth Accuracy is 1cm
+Performance | It can measure pressure with 1 cm accuracy up to a depth of 300 meters; It offers temperature measurement with ±1°C accuracy. Depth Accuracy is 1cm
 |Data Access| provides access to data via I2C, making it easy to use. I2C Voltage is 3.3V.
 |Compatibility | Compatible with PixHawk and other flight control boards; supported by ArduPilot and ArduSub.
 |Maximum Depth |Can measure up to a depth of 300 meters.

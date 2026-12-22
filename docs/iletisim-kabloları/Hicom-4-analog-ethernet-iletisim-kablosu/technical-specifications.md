@@ -8,11 +8,11 @@ sidebar_position : 2
 |------------------------------|------------------------|---------------|
 | Dış Kaplama                  | Poliüretan             |               |
 | İç Tel Kalınlığı             | 26 AWG                 |               |
-| Çap                          | 6 mm                   | 0.23 in       |
+| Çap                          | 4 mm                   | 0.15 in       |
 | Uzunluk                      | 30 – 200 m             | 100 – 650 ft  |
 | Çalışma Mukavemeti           | 45 kgf                 | 100 lbf       |
-| Kırılma Dayanımı             | >100 kg/f              | 220 lbf       |
-| Minimum Çalışma Bükülme Çapı | 75mm                   | 25mm          |
+| Kırılma Dayanımı             | >155 kg/f              | 340 lbf       |
+| Minimum Çalışma Bükülme Çapı | 75mm                   | 3 in          |
 | Tatlı Suda Kaldırma Kuvveti  | Nötr                   |               |
 | Tuzlu Suda Kaldırma Kuvveti  | Hafif Pozitif          |               |
 | İletkenler                   | 2 Çift Bükümlü, 26 AWG |               |

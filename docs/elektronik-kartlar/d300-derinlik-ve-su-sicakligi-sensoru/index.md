@@ -18,7 +18,7 @@ Bu derinlik ve sıcaklık sensörü, MS5837-30BA modülü kullanılarak gelişti
 Özellik                  |                                                                                                                                                                                                                                     |
 |----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |Entegrasyon        |Sensör, voltaj dönüştürücü kartıyla entegre edilmiş, kolay müdahale edilebilir yapıdadır.                                                                                                                        |
-Performans | 300 metre derinliğe kadar 2mm hassasiyetle basınç ölçümü yapabilir; ±1°C hassasiyetle sıcaklık ölçümü sunar. Derinlik Hassasiyeti 1cmdir|
+Performans | 300 metre derinliğe kadar 1 cm hassasiyetle basınç ölçümü yapabilir; ±1°C hassasiyetle sıcaklık ölçümü sunar. Derinlik Hassasiyeti 1cmdir|
 |Veri Erişimi| I2C aracılığıyla verilere erişim sağlar, bu kullanımı kolaylaştırır. I2C Gerilimi 3.3V dur.|
 |Uyumluluk                   |PixHawk ve diğer uçuş kontrol kartlarıyla uyumlu; ArduPilot ve ArduSub tarafından desteklenir.|
 |Maksimum Derinlik | 300 metre derinliğe kadar ölçüm yapabilir.|

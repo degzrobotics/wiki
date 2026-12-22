@@ -13,6 +13,19 @@ import DocCardList from '@theme/DocCardList';
 ![Mitras thruster](./image/Mitras-ing.png)
 
 
+## Technical Specifications
+
+| Feature | Value |
+|---|---|
+| Voltage | 3S-6S (12 – 25.2 V) |
+| Thrust (24V / 16V / 12V) | >3 kgf / >2.4 kgf / >1.7 kgf |
+| Current (24V / 16V / 12V) | ~10 A / ~8 A / ~6 A |
+| Max depth | 500 m |
+| Recommended driver | Blu 30A ESC |
+| Dimensions | 83 × 86 × 93.5 mm |
+| Weight | 250 g |
+| Box contents | Mitras thruster, M5x16 screws ×4, reverse propeller |
+
 ## Step 1: Motor Assembly
 When we start assembling the motor, we first take our black M1 Motor and place it into the blue Mitras Motor Holder. When joining these two parts, we use only one screw of size M10x15. The screw is fixed by threading it through the hole in the body of the motor and the corresponding hole in the motor holder. When screwing in, we make sure that the screw is fully seated and that the motor is securely mounted in the holder. Thus, our motor is securely fixed to the holder and we are ready to move on to the next assembly steps.
 

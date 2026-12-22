@@ -27,6 +27,7 @@ Teknik özellikleri arasında iç çap, dış çap, tuzlu suda kullanıma uygun 
 - Patentli aktarım teknolojisi
 - Daha az sızdırmazlık elemanı(her kapakta aktarımlar dahil 4 adet)
 - 8 motora kadar çıkış(24 Pin) / 8pin iletişim hattı / 4 adet(8 pin) - anahtarlama kanalı hattı
+- Uzunluk seçenekleri: 200 / 250 / 300 / 350 mm
 - *Azami derinlik, hazne uzunluğuna göre fark göstermektedir.
 
 ## Kutu İçeriği
@@ -50,6 +51,8 @@ Teknik özellikleri arasında iç çap, dış çap, tuzlu suda kullanıma uygun 
 250mm Hazne
 
 Arka Alüminyum Flanş – 300g
+
+200mm akrilik – (ağırlık bilgisi eklenecek)
 
 250mm akrilik – 430g
 

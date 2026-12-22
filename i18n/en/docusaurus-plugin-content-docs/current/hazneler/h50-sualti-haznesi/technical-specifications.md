@@ -21,8 +21,8 @@ sidebar_position : 2
 - Acrylic in Any Length
 - H50 Flange (2 pcs)
 - H50 Cover
-- H50 Windshield Acrylic
-- H50 Transponder Card
+- H50 Front Acrylic
+- H50 Transfer Board
 - 2×37 O-ring (7 pcs)
 - Gress
 - M3x12 Cap Screw (10 pcs)
