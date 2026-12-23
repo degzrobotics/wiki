@@ -36,11 +36,11 @@ Technical features include inner diameter, outer diameter, saltwater material, a
 - H100 Flange (2 pcs)
 - H100 Cover
 - H100 Front Acrylic
-- H100 Transfer Board
 - Cable Penetrator
 - 3×82 O-ring (7 pcs)
 - 3ML Special Grease Oil
-- M3x16 Imbus Bolt (14 pcs)
+- M3x8 Allen screw for aluminium cap (8 pcs)
+- M3x16 Allen screw for acrylic cap (8 pcs)
 
 ![h100 underwater chamber](./image/IMG_3829-scaled.jpg)
 

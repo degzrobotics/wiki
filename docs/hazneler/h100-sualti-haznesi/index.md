@@ -36,11 +36,11 @@ Teknik özellikleri arasında iç çap, dış çap, tuzlu suda kullanıma uygun 
 - H100 Flanş (2 adet)
 - H100 Kapak
 - H100 Ön Cam Akriliği
-- H100 Aktarıcı Kart
 - Kablo Penetratörü
 - 3×82 O-ring (7 adet)
 - 3ML Özel Gres Yağı
-- M3x16 İmbus Civata (14 adet)
+- Alüminyum kapak için M3x8 imbus vida (8 adet)
+- Akrilik kapak için M3x16 imbus vida (8 adet)
 
 ![h100 sualtı hazne](./image/IMG_3829-scaled.jpg)
 
