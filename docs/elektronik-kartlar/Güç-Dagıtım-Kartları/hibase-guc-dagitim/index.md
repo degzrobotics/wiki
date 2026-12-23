@@ -21,8 +21,8 @@ Hi Base kartı, kullanıcıların enerji tüketimlerini anlık olarak izlemeleri
 |Manyetik anahtarlama|Fiziksel temas gerektirmeden, manyetik bir alan aracılığıyla cihazın açılıp kapanmasını sağlar.|
 |Harici anahtar|Kullanıcıların cihazı dışarıdan bir anahtar aracılığıyla kontrol etmesine olanak tanır.|
 |**Elektriksel Karakteristik**|
-|Azami Akım| 200 Amper(120 ampere kadar test edilmiştir.)|
-|Sürekli Akım| 60 Amper|
+|Anlık Azami Akım| 120 Amper|
+|Sürekli Akım| 80 Amper|
 |Giriş Gerilimi| 6-48 Vdc|
 |Pil Türleri| 2s – 12s|
 |**Sensörler**|
@@ -34,7 +34,7 @@ Hi Base kartı, kullanıcıların enerji tüketimlerini anlık olarak izlemeleri
 ![Hi-Base](./image/hıbase-tablo.png) 
 
 :::note
-Hi base kartının maksimum akımı 200 amperdir fakat 120 ampere kadar test edilmiştir 
+Hi Base kartının sürekli akım kapasitesi 80 amper, anlık azami akımı 120 amperdir. 
 :::
 
 ## Pin Diyagramı

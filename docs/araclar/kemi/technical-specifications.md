@@ -25,7 +25,7 @@ sidebar_position : 2
 | Kontrol Mesafesi              | 4 Km                                                                                                                                                                                                                    |
 |Görüntü Aktarımı   | 1080 p                                                                                                                    |
 | Konum Aktarımı                    | Evet                                                              |    |        |
-| Görüntü Gecikmesi                     | 35 ms                     |    |        |
+| Görüntü Gecikmesi                     | 22 ms                     |    |        |
 |Kayıt  Süresi            |  8 Saate kadar                                                                                                                                                                                             |
 | Gövde Malzemesi             | Polietilen /   ABS                                                                                                                                                                                                                    |
 |Aydınlatmalar   | Toplam 3000 lümen                                                                                                                   |

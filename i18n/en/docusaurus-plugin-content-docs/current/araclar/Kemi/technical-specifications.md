@@ -26,7 +26,7 @@ sidebar_position : 2
 | Control Distance | 4 Km
 |Image Transfer | 1080 p |
 | Location Transfer | Yes | | | |
-| Image Delay | 35 ms | | | |
+| Image Delay | 22 ms | | | |
 |Recording Time | Up to 8 Hours
 | Body Material | Polyethylene / ABS
 |Lights | 3000 lumens total |

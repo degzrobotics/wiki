@@ -6,11 +6,11 @@ pagination_prev: null
 
 import DocCardList from '@theme/DocCardList';
 
-# Ürün Hakkında
+# H-60 Sualtı Haznesi
 
-Sızdırmaz haznemiz sualtı araçlarında elektronik sistemi korumak amacıyla geliştirilmiştir. Patenli aktarım teknolojisi kullanılarak geliştirilmiş tek sızdırmaz haznedir. Haznenin dış yüzeyinde yer alan PCB aktarım kartı sayesinde her türlü sualtı tasarımında kolaylıkla kullanılmaktadır.
+Sızdırmaz haznemiz sualtı araçlarında elektronik sistemi korumak amacıyla geliştirilmiştir. 50 mm iç ve 60 mm dış çapıyla kompakt sualtı projeleri için uygundur.
 
-![h50 hazne](./image/h50-1-scaled.jpg)
+![h60 hazne](./image/h50-1-scaled.jpg)
 
  Sualtı aracınızın su içerisinde sert bir yüzeye çarpması sonucunda elektronik sisteminizi korumaktadır. Denizde ve havuzda test edilmiştir. Manuel ve otonom sualtı araçları için uygundur. Haznemizin montaj ve lehimleme videolarını izleyerek hızlı bir şekilde kullanmaya başlayabilirsiniz.
 
